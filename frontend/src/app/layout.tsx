@@ -8,7 +8,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://seo.freeyoutubetool
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "TubePilot AI — Free YouTube SEO, Keyword Research & Creator Intelligence",
+    default: "TubePilot AI — Free YouTube SEO & Keyword Research",
     template: "%s | TubePilot AI",
   },
   description:
@@ -46,10 +46,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/icon.png",
-        width: 512,
-        height: 512,
-        alt: "TubePilot AI — Creator Intelligence Logo",
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "TubePilot AI — Free YouTube SEO & Keyword Research",
       },
     ],
   },
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     title: "TubePilot AI — YouTube SEO & Keyword Intelligence",
     description:
       "Deterministic YouTube keyword research, 18-point video SEO audit, and viral outlier detection without mandatory paid APIs.",
-    images: ["/icon.png"],
+    images: ["/opengraph-image"],
   },
   robots: {
     index: true,

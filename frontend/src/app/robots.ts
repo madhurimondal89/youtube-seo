@@ -29,7 +29,6 @@ export default function robots(): MetadataRoute.Robots {
           "/api/",
           "/settings",
           "/api-setup",
-          "/_next/",
         ],
       },
       // AI & LLM Search Crawlers (Explicitly Allowed for GEO)
