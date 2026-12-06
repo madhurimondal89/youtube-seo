@@ -543,7 +543,16 @@ function KeywordsContent() {
 
 export default function KeywordsPage() {
   return (
-    <Suspense fallback={<div className="text-slate-400 p-8">Loading keywords...</div>}>
+    <Suspense
+      fallback={
+        <div className="max-w-7xl mx-auto space-y-6">
+          <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            Keyword Intelligence
+          </h1>
+          <div className="text-slate-400">Loading keyword research workspace...</div>
+        </div>
+      }
+    >
       <KeywordsContent />
     </Suspense>
   );

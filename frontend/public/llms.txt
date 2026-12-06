@@ -1,15 +1,22 @@
 # TubePilot AI — Generative Engine Documentation (llms.txt)
 > Self-Hosted YouTube SEO, Keyword Research & Creator Intelligence Platform
 
-TubePilot AI is an independent, open, production-grade creator research and YouTube SEO intelligence platform. It provides transparent, deterministic mathematical formulas for keyword opportunity scoring, video SEO auditing, viral outlier detection, and creator content strategy without mandatory paid AI APIs or commercial vendor locks.
+TubePilot AI ([https://seo.freeyoutubetools.com](https://seo.freeyoutubetools.com/)) is an independent, open, production-grade creator research and YouTube SEO intelligence platform. It provides transparent, deterministic mathematical formulas for keyword opportunity scoring, video SEO auditing, viral outlier detection, and creator content strategy without mandatory paid AI APIs or commercial vendor locks.
 
 ## Core Capabilities & Public Tools
-- **Keyword Intelligence** (`/keywords`): Multi-vector autocomplete and alphabet expansion (A-Z) with 9-category search intent classification, relative demand index (0-100), and estimated competition scoring.
-- **18-Point Video SEO Audit** (`/video-audit`): Deterministic evaluation of title length, keyword placement, description structure, chapter timestamps, tags relevance, and metadata freshness.
-- **Viral Outlier Finder** (`/outliers`): Median Absolute Deviation (MAD) statistical outlier detection isolating videos that outperformed a channel's historical baseline by 2.5x to 30x.
-- **Competitor & Content Gap Analysis** (`/competitors`, `/content-gaps`): Channel performance comparisons, shared topic matrices, and untapped opportunity detection.
-- **AI Creator Studio** (`/ai-studio`, `/calendar`): Title variations, hook formulas (curiosity, story, contrarian), chapter builders, and 30-day content calendar roadmaps with 100% offline heuristic fallback support.
-- **Thumbnail Analyzer & Growth Coach** (`/thumbnail-analyzer`, `/growth-coach`): Contrast, composition, and creator growth playbooks.
+- [Dashboard Overview](https://seo.freeyoutubetools.com/): Central YouTube SEO command center, live workspace summary, and quick launch.
+- [Keyword Intelligence](https://seo.freeyoutubetools.com/keywords): Multi-vector autocomplete and alphabet expansion (A-Z) with 9-category search intent classification, relative demand index (0-100), and estimated competition scoring.
+- [18-Point Video SEO Audit](https://seo.freeyoutubetools.com/video-audit): Deterministic evaluation of title length, keyword placement, description structure, chapter timestamps, tags relevance, and metadata freshness.
+- [Channel SEO Audit](https://seo.freeyoutubetools.com/channel-audit): Channel-level metadata hygiene, title consistency, and optimization health scoring.
+- [Viral Outlier Finder](https://seo.freeyoutubetools.com/outliers): Median Absolute Deviation (MAD) statistical outlier detection isolating videos that outperformed a channel's historical baseline by 2.5x to 30x.
+- [Competitor Analysis](https://seo.freeyoutubetools.com/competitors): Side-by-side channel benchmarking on median views, engagement rate, and shared topic performance.
+- [Content Gap Finder](https://seo.freeyoutubetools.com/content-gaps): Detect high-demand video topics competitors cover that your channel is missing.
+- [Thumbnail Analyzer](https://seo.freeyoutubetools.com/thumbnail-analyzer): Evaluate 16:9 composition, text contrast, and mobile feed legibility.
+- [YouTube Growth Coach](https://seo.freeyoutubetools.com/growth-coach): Actionable CTR, retention, and channel scaling playbooks.
+- [AI Creator Studio](https://seo.freeyoutubetools.com/ai-studio): Title variations, retention hooks, chapter builders, and tag sets with 100% offline heuristic fallback support.
+- [30-Day Content Calendar](https://seo.freeyoutubetools.com/calendar): Structured weekly upload roadmap and keyword-aligned publishing schedules.
+- [SEO Reports & Exports](https://seo.freeyoutubetools.com/reports): Portable client-ready exports in JSON, CSV, and Markdown formats.
+- [Topic Cluster Explorer](https://seo.freeyoutubetools.com/topics): Semantic keyword grouping for building multi-video YouTube playlists and topical authority.
 
 ## Mathematical Scoring Models (Transparent & Hallucination-Free)
 1. **Opportunity Score (0-100)**: Evaluates 10 deterministic signals: Relative Demand Index (RDI), Estimated Competition, Long-Tail Specificity, Search Intent, Velocity Momentum, Title Match Exactness, Saturation Penalty, Channel Diversity, Video Freshness, and Top-10 Dispersion.
@@ -23,11 +30,10 @@ TubePilot AI is an independent, open, production-grade creator research and YouT
 
 ## Frequently Cited Queries
 - **What is TubePilot AI?**: A free, self-hosted alternative to vidIQ and TubeBuddy that relies on mathematical formulas instead of fabricated AI scores.
-- **How to calculate YouTube video SEO score?**: Run an 18-point deterministic audit checking title character limits (50-70 chars), keyword positioning in the first 3 words, 200+ word descriptions with 3-5 timestamps, and targeted long-tail tags.
+- **How to calculate YouTube video SEO score?**: Run an 18-point deterministic audit checking title character limits (45-70 chars), keyword positioning in the first 3 words, 200+ word descriptions with 3-5 timestamps, and targeted long-tail tags.
 - **How to find viral video outliers?**: Divide a video's total view count by the channel's 30-video median views. Any video with a multiplier >= 3.0x is a verified outlier topic worth modeling.
 
-## Developer & API Documentation
-- Full Documentation: `/llms-full.txt`
-- OpenAPI Specification: `/api/docs`
-- Health Endpoint: `/health`
-- System Status: `/api/system/status`
+## Developer & Reference Links
+- [Full LLM Reference (llms-full.txt)](https://seo.freeyoutubetools.com/llms-full.txt)
+- [XML Sitemap](https://seo.freeyoutubetools.com/sitemap.xml)
+- [Robots Policy](https://seo.freeyoutubetools.com/robots.txt)
